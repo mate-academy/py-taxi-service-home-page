@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.wrapper {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+}
+
+.sidebar {
+    min-width: 180px;
+}
+
+.content {
+    flex: 1;
+}
