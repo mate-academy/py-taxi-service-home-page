@@ -1,8 +1,8 @@
+from django.shortcuts import render
+
 from taxi.models import Driver
 from taxi.models import Manufacturer
 from taxi.models import Car
-
-from django.shortcuts import render
 
 
 def index(request):
