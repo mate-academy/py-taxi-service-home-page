@@ -23,4 +23,3 @@ urlpatterns = [
     path(
         "", include("taxi.urls", namespace="taxi")
     ),]
-
